@@ -5,10 +5,11 @@ einladen der daten, bewohnte gebiete, farbauswahl, erste erstellung eines layout
 ![MSS](MSS.png)
 
 # Bevölkerungsverteilung in den lebensweltlich orientierten Räumen Berlin (2019)
+![LOR](LOR.png)
 ## Thematik und Problematik
 verschiedene datendarstellungen führen zu anderen Karten bei gleichen daten
 ### einzelne Verfahren erklären
-![LOR](LOR.png)
+
 
 # Standortanalyse
 GIS-gestützte Standortanalyse für Berlin: Raum für neue Boulderhallen
