@@ -1,8 +1,13 @@
 # Grundlagen der Geoinformationssysteme
-## Monitoring der sozialen Stadtentwicklung (2025)
+# Monitoring der sozialen Stadtentwicklung (2025)
+## Methodik
+einladen der daten, bewohnte gebiete, farbauswahl, erste erstellung eines layout, verknüpfen des maßstabes mit karte
 ![MSS](MSS.png)
 
-## Bevölkerungsverteilung in den lebensweltlich orientierten Räumen Berlin (2019)
+# Bevölkerungsverteilung in den lebensweltlich orientierten Räumen Berlin (2019)
+## Thematik und Problematik
+verschiedene datendarstellungen führen zu anderen Karten bei gleichen daten
+### einzelne Verfahren erklären
 ![LOR](LOR.png)
 
 # Standortanalyse
