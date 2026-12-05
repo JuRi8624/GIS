@@ -31,8 +31,8 @@ Wenn man von einem Datensatz mit 20 Werten und 5 Klassen ausgeht, kann man sich 
 
 - Gruppe 1: 1, 2, 3, 4, 5
 - Gruppe 2: 12, 13, 14
-- Gruppe 3: 23, 24, 25, 27
-- Gruppe 4: 35, 36, 37
+- Gruppe 3: 23, 24, 25, 26
+- Gruppe 4: 32, 35, 36
 - Gruppe 5: 50, 51, 52, 53, 54
 
 #### Klassifizierung in Quantilen
@@ -42,9 +42,16 @@ Dem obigen Beispiel entsprechend würde dies dann so aussehen, jede Klasse beinh
 
 - Gruppe 1: 1, 2, 3, 4
 - Gruppe 2: 5, 12, 13, 14
-- Gruppe 3: 23, 24, 25, 27
-- Gruppe 4: 35, 36, 37, 50
+- Gruppe 3: 23, 24, 25, 26
+- Gruppe 4: 32, 35, 36, 50
 - Gruppe 5: 51, 52, 53, 54
+
+#### Klassifizierung in gleichen Intervallen
+Die Unterteilung dieser Klassen erfolgt in Intervalle, die alle den gleichen Abstand haben. Die Intervallgrenzen werden hier berechnet: 
+
+\[
+\Delta x=\frac{x_{\max}-x_{\min}}{k}
+\]
 
 ## Standortanalyse
 GIS-gestützte Standortanalyse für Berlin: Raum für neue Boulderhallen
