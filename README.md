@@ -1,5 +1,5 @@
 # Grundlagen der Geoinformationssysteme
-# Monitoring der sozialen Stadtentwicklung (2025)
+# Monitoring der sozialen Stadtentwicklung (2023)
 ![MSS](MSS.png)
 
 In der ersten Übung des Moduls "Grundlagen der Geoinformationssysteme" haben wir uns mit den Grundlagen von QGis beschäftigt. Es ging hier also primär um das Kennenlernen einiger Werkzeuge und das Darstellen der Daten im Layout.
