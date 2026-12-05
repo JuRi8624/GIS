@@ -55,11 +55,11 @@ $$
 
 Der Minimalwert der Daten wird hier vom Maximalwert subtrahiert und anschließend durch die Anzahl der gewünschten Klassen geteilt, hier 5. Ein Intervall $\Delta x$ ist hier also 10,6 lang. Daraus entstehen dann folgende Intervallgrenzen:
 
-- 1 - 11,6
-- 11, 6 - 22,2
-- 22,2 - 32,8
-- 32,8 - 43,4
-- 43,4 - 54,0
+- Intervall 1: 1 - 11,6
+- Intervall 2: 11, 6 - 22,2
+- Intervall 3: 22,2 - 32,8
+- Intervall 4: 32,8 - 43,4
+- Intervall 5: 43,4 - 54,0
 
 Die einzelnen Werte werden dann in die zutreffenden Intervalle geordnet und dies sind dann die Klassen:
 
