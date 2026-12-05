@@ -53,7 +53,7 @@ $$
 \Delta x = \frac{x_{\max}-x_{\min}}{k}
 $$
 
-Der Minimalwert der Daten wird hier vom Maximalwert subtrahiert und anschließend durch die Anzahl der gewünschten Klassen geteilt, hier 5. Ein Intervall $\Delta ist hier also 10,6 lang. Daraus entstehen dann folgende Intervallgrenzen:
+Der Minimalwert der Daten wird hier vom Maximalwert subtrahiert und anschließend durch die Anzahl der gewünschten Klassen geteilt, hier 5. Ein Intervall $\Delta x$ ist hier also 10,6 lang. Daraus entstehen dann folgende Intervallgrenzen:
 
 - 1 - 11,6
 - 11, 6 - 22,2
