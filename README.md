@@ -71,6 +71,11 @@ Die einzelnen Werte werden dann in die zutreffenden Intervalle geordnet und dies
 
 Es ist durchaus möglich, dass trotz unterschiedlicher Klassifizierung gleiche Klassen das Ergbenis sind. Dies liegt dann aber an dem entsprechenden Datensatz.
 
+### Absolute und relative Bevölkerungsdarstellung
+### Methodisches Vorgehen
+### Ergenis und Interpretation
+### Fazit
+
 ## Standortanalyse
 GIS-gestützte Standortanalyse für Berlin: Raum für neue Boulderhallen
 ### Projektbeschreibung und Zielsetzung
