@@ -1,8 +1,14 @@
 # Grundlagen der Geoinformationssysteme
 # Monitoring der sozialen Stadtentwicklung (2025)
-## Methodik
-einladen der daten, bewohnte gebiete, farbauswahl, erste erstellung eines layout, verknüpfen des maßstabes mit karte
 ![MSS](MSS.png)
+
+In der ersten Übung des Moduls "Grundlagen der Geoinformationssysteme" haben wir uns mit den Grundlagen von QGis beschäftigt. Es ging hier also primär um das Kennenlernen einiger Werkzeuge und das Darstellen der Daten im Layout.
+
+Die zu verwendenden Daten wurden zur Verfügung gestellt und auf Grundlage dieser dann eine Karte zur Sozialstruktur Berlins erstellt. Auf deren Grundlage habe ich die einzelnen Räume kategorisiert dargestellt, wobei insbesondere bei der Symbolisierung einiges ausprobiert wurde. Für die unbewohnten Gebiete wurde außerdem ein Datensatz implementiert, dieser grau dargestellt und der entsprechende Layer dann über das Layer der bewohnten Gebiete geschoben.
+
+Außerdem haben wir uns mit der Layoutbearbeitung beschäftigt. Hier war das Einfügen der Karte, Beschriftungen und insbesondere des zur Karte passenden Maßstabes im Vordergrund sowie das Erstellen der Legende.
+
+Aus der Karte selber ist ersichtlich, dass die Statusklasse "mittel" am häufigsten in den einzelnen Planungsräumen Berlins vertreten ist. Zudem gibt es gerade im nördlicheren Teil der Stadt gehäufter Planungsräume mit sehr niedriger - niedriger Statusklasse. Außerdem ist gerade in den Randgebieten Berlins die höhere Statusklasse verstärkt vertreten, während die Statusklassen "niedrig" bis "mittel" eben eher - aber natürlich nicht ausschließlich - im Zentrum Berlins aufkommt.
 
 # Bevölkerungsverteilung in den lebensweltlich orientierten Räumen Berlin (2019)
 ![LOR](LOR.png)
