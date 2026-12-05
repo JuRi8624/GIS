@@ -66,7 +66,7 @@ Die einzelnen Werte werden dann in die zutreffenden Intervalle geordnet und dies
 - Klasse 1: 1, 2, 3, 4, 5
 - Klasse 2: 12, 13, 14
 - Klasse 3: 23, 24, 25, 26, 32
-- Klasse 4: 35, 36, 37
+- Klasse 4: 35, 36
 - Klasse 5: 50, 51, 52, 53, 54
 
 Es ist durchaus möglich, dass trotz unterschiedlicher Klassifizierung gleiche Klassen das Ergbenis sind. Dies liegt dann aber an dem entsprechenden Datensatz.
