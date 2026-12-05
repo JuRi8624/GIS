@@ -1,5 +1,5 @@
 # Grundlagen der Geoinformationssysteme
-# Monitoring der sozialen Stadtentwicklung (2023)
+## Monitoring der sozialen Stadtentwicklung (2023)
 ![MSS](MSS.png)
 In der ersten Übung des Moduls "Grundlagen der Geoinformationssysteme" haben wir uns mit den Grundlagen von QGIS beschäftigt. Es ging hier also primär um das Kennenlernen einiger Werkzeuge und das Darstellen der Daten im Layout.
 
@@ -11,19 +11,19 @@ Außerdem haben wir uns mit der Layoutbearbeitung beschäftigt. Hier stand das E
 ### Ergebnis und Interpretation
 Aus der Karte selber ist ersichtlich, dass die Statusklasse "mittel" zu circa zwei Dritteln in den Planungsräumen Berlins vertreten ist. Zudem gibt es gerade im nördlicheren Teil der Stadt eine Häufung von Planungsräumen mit sehr niedriger - niedriger Statusklasse. Außerdem ist gerade in den Randgebieten Berlins die höhere Statusklasse verstärkt vertreten, während die Statusklassen "niedrig" bis "mittel" eben eher - aber natürlich nicht ausschließlich - im Zentrum Berlins auftreten.
 
-# Bevölkerungsverteilung in den lebensweltlich orientierten Räumen Berlin (2019)
+## Bevölkerungsverteilung in den lebensweltlich orientierten Räumen Berlin (2019)
 ![LOR](LOR.png)
-## Thematik und Problematik
+### Thematik und Problematik
 verschiedene datendarstellungen führen zu anderen Karten bei gleichen daten
-### einzelne Verfahren erklären
+#### einzelne Verfahren erklären
 
 
-# Standortanalyse
+## Standortanalyse
 GIS-gestützte Standortanalyse für Berlin: Raum für neue Boulderhallen
-## Projektbeschreibung und Zielsetzung
+### Projektbeschreibung und Zielsetzung
 Seit einigen Jahren gewinnt Bouldern, also das Klettern ohne Hilfsmittel in verhältnismäßig geringer Höhe, enorm an Beliebtheit. Insbesondere in Berlin ist die Nachfrage sehr groß, weshalb eine neue, gut gelegene Boulderhalle durchaus lukrativ laufen könnte. Ziel dieser Standortanalyse ist es, Bestandsgebäude innerhalb Berlins zu finden, welche potenziell zu einer Boulderhalle umgebaut werden könnten. Dabei soll die Analyse eher als Vorauswahl dienen, damit nachfolgend vor Ort die Verfügbarkeit und bauliche Eignung überprüft werden kann.
 
-## Kriterien der Standortanalyse
+### Kriterien der Standortanalyse
 Für die Standortanalyse in QGIS wurde sich auf fünf Kriterien fokussiert, zusätzlich ist noch ein sechstes Kriterium angedacht.
 
 1. Gebäudegrundfläche: Die Fläche des Bestandgebäudes, in welche die Boulderhalle gebaut werden soll, beträgt mindestens 2000m². Dies ist daraus abgeleitet, dass Boulderhallen im Schnitt eine Fläche von 1500m² bis 3000m² haben.
@@ -42,7 +42,7 @@ Für die Standortanalyse in QGIS wurde sich auf fünf Kriterien fokussiert, zus�
 ![Kriterien](Kriterien_Standortanalyse_Boulderhalle.png)
 [Die Karte als PDF ansehen](Kriterien_Standortanalyse_Boulderhalle.pdf)
 
-## Methodisches Vorgehen
+### Methodisches Vorgehen
 Da es das Ziel dieser Standortanalyse ist, geeignete Bestandsgebäude zu finden, habe ich als erstes die ALKIS-Gebäudedaten über einen WFS in QGIS eingebunden und alle Gebäude mit einer Grundfläche von 2000m² oder mehr ausgewählt. 
 
 Die nächste Einschränkung erfolgte anschließend über die Gebäudefunktion: Hier habe ich wieder nur die Gebäude, welche überwiegend gewerblich oder industriell genutzt werden, ausgewählt. 
@@ -65,7 +65,7 @@ Ursprünglich hatte ich zudem auch geplant die Gebäudehöhe bzw. innere Raumhö
 
 Dennoch konnte ich mit den genutzten Daten durchaus eine Vorauswahl treffen.
 
-## Ergebnis der Standortanalyse
+### Ergebnis der Standortanalyse
 ![Standortanalyse Berlin](Standortanalyse_Boulderhalle_Berlin.png)
 [Die Karte als PDF ansehen](Standortanalyse_Boulderhalle_Berlin.pdf)
 
@@ -79,7 +79,7 @@ Des Weiteren reicht die Standortanalyse selbstverständlich nicht aus, um wirkli
 
 Als nächsten Schritt müsste man nun also die einzelnen Gebäude ihrer Tauglichkeit nach bewerten. Und hierfür liefert die Standortanalyse bereits eine solide Grundlage.
 
-## Datengrundlage
+### Datengrundlage
 Senatsverwaltung für Stadtentwicklung, Bauen und Wohnen Berlin: ALKIS Berlin Gebäude. Web Feature Service (WFS), Layer alkis_gebaeude:gebaeude. Geoportal Berlin. Lizenz: Datenlizenz Deutschland - Zero 2.0. [21.11.2026]
 
 c OpenStreetMap-Mitwirkende: Standorte bestehender Boulderhallen Berlin. OpenStreetMap, Lizenz: Open Database License (ODbL) 1.0. [21.11.2026]
