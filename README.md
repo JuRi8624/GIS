@@ -69,6 +69,8 @@ Die einzelnen Werte werden dann in die zutreffenden Intervalle geordnet und dies
 - Klasse 4: 35, 36, 37
 - Klasse 5: 50, 51, 52, 53, 54
 
+Es ist durchaus möglich, dass trotz unterschiedlicher Klassifizierung gleiche Klassen das Ergbenis sind. Dies liegt dann aber an dem entsprechenden Datensatz.
+
 ## Standortanalyse
 GIS-gestützte Standortanalyse für Berlin: Raum für neue Boulderhallen
 ### Projektbeschreibung und Zielsetzung
