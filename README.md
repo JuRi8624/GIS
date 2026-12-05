@@ -29,22 +29,22 @@ Bei der Klassifizierung nach Jenks werden im Grunde Gruppen gebildet, welche unt
 
 Wenn man von einem Datensatz mit 20 Werten und 5 Klassen ausgeht, kann man sich das folgendermaßen vorstellen:
 
-- Gruppe 1: 1, 2, 3, 4, 5
-- Gruppe 2: 12, 13, 14
-- Gruppe 3: 23, 24, 25, 26
-- Gruppe 4: 32, 35, 36
-- Gruppe 5: 50, 51, 52, 53, 54
+- Klasse 1: 1, 2, 3, 4, 5
+- Klasse 2: 12, 13, 14
+- Klasse 3: 23, 24, 25, 26
+- Klasse 4: 32, 35, 36
+- Klasse 5: 50, 51, 52, 53, 54
 
 #### Klassifizierung in Quantilen
 Hier wird in fünf gleich große Klassen unabhängig von den Werten unterteilt. Das bedeutet, dass es innerhalb einer Klasse auch hohe Varianzen unter den einzelnen Werten geben kann, die Klassen aber alle gleich viele Werte beinhalten.
 
 Dem obigen Beispiel entsprechend würde dies dann so aussehen, jede Klasse beinhaltet 4 Werte:
 
-- Gruppe 1: 1, 2, 3, 4
-- Gruppe 2: 5, 12, 13, 14
-- Gruppe 3: 23, 24, 25, 26
-- Gruppe 4: 32, 35, 36, 50
-- Gruppe 5: 51, 52, 53, 54
+- Klasse 1: 1, 2, 3, 4
+- Klasse 2: 5, 12, 13, 14
+- Klasse 3: 23, 24, 25, 26
+- Klasse 4: 32, 35, 36, 50
+- Klasse 5: 51, 52, 53, 54
 
 #### Klassifizierung in gleichen Intervallen
 Die Unterteilung dieser Klassen erfolgt in Intervalle, die alle den gleichen Abstand haben. Die Intervallgrenzen werden hier berechnet: 
@@ -52,6 +52,22 @@ Die Unterteilung dieser Klassen erfolgt in Intervalle, die alle den gleichen Abs
 $$
 \Delta x = \frac{x_{\max}-x_{\min}}{k}
 $$
+
+Der Minimalwert der Daten wird hier vom Maximalwert subtrahiert und anschließend durch die Anzahl der gewünschten Klassen geteilt, hier 5. Ein Intervall ist hier also 10,6 lang. Daraus entstehen dann folgende Intervallgrenzen:
+
+- 1 - 11,6
+- 11, 6 - 22,2
+- 22,2 - 32,8
+- 32,8 - 43,4
+- 43,4 - 54,0
+
+Die einzelnen Werte werden dann in die zutreffenden Intervalle geordnet und dies sind dann die Klassen:
+
+- Klasse 1: 1, 2, 3, 4, 5
+- Klasse 2: 12, 13, 14
+- Klasse 3: 23, 24, 25, 26, 32
+- Klasse 4: 35, 36, 37
+- Klasse 5: 50, 51, 52, 53, 54
 
 ## Standortanalyse
 GIS-gestützte Standortanalyse für Berlin: Raum für neue Boulderhallen
