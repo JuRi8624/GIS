@@ -1,6 +1,7 @@
 # Grundlagen der Geoinformationssysteme
 ## Monitoring der sozialen Stadtentwicklung (2023)
 ![MSS](MSS.png)
+
 In der ersten Übung des Moduls "Grundlagen der Geoinformationssysteme" haben wir uns mit den Grundlagen von QGIS beschäftigt. Es ging hier also primär um das Kennenlernen einiger Werkzeuge und das Darstellen der Daten im Layout.
 
 ### Methodisches Vorgehen und Gestaltung
@@ -13,10 +14,37 @@ Aus der Karte selber ist ersichtlich, dass die Statusklasse "mittel" zu circa zw
 
 ## Bevölkerungsverteilung in den lebensweltlich orientierten Räumen Berlin (2019)
 ![LOR](LOR.png)
-### Thematik und Problematik
-verschiedene datendarstellungen führen zu anderen Karten bei gleichen daten
-#### einzelne Verfahren erklären
 
+Während der zweiten Übung haben wir zum Einen weitere Werkzeuge in QGIS kennengelernt und Datensätze miteinander verknüpft, zum Anderen haben wir uns aber auch damit beschäftigt, dass unsere Darstellung von gleichen Datensätzen eben unterschiedlich sein kann und Karten daher eben auch beeinflussen können.
+
+### Thematik und Problematik
+Einfach gesagt unterliegen Karten einem Problem: selbst bei gleichen Datensätzen können bei unterschiedlicher Auswertung und Darstellung die Ergebnisse anders aussehen. Auch durch intentionale Farbgebung könne wir die Wirkung einer Karte beeinflussen. Wenn dann noch unterschiedliche Analysewerkzeuge hinzukommen, können in Karten dargestellte Daten ihre Wirkung ändern.
+
+Gerade deshalb ist Transparenz hier besonders wichtig: Nicht nur unsere Quellen müssen offen dargelegt werden, sondern eben auch unsere Vorgehensweise der Bearbeitung oder Klassifizierung von Daten.
+
+Wir haben dies beispielhaft an der Bevölkerungsverteilung in den lebensweltlich orientierten Räumen Berlins anhand unterschiedlicher Klassifizierungen durchgeführt.
+
+#### Klassifizierung nach Jenks
+Bei der Klassifizierung nach Jenks werden im Grunde Gruppen gebildet, welche untereinander eine maximale Varianz haben, in sich aber so klein wie möglich. Also sind hier insbesondere Werte innerhalb einer Klasse, welche ähnlich sind.
+
+Wenn man von einem Datensatz mit 20 Werten und 5 Klassen ausgeht, kann man sich das folgendermaßen vorstellen:
+
+- Gruppe 1: 1, 2, 3, 4, 5
+- Gruppe 2: 12, 13, 14
+- Gruppe 3: 23, 24, 25, 27
+- Gruppe 4: 35, 36, 37
+- Gruppe 5: 50, 51, 52, 53, 54
+
+#### Klassifizierung in Quantilen
+Hier wird in fünf gleich große Klassen unabhängig von den Werten unterteilt. Das bedeutet, dass es innerhalb einer Klasse auch hohe Varianzen unter den einzelnen Werten geben kann, die Klassen aber alle gleich viele Werte beinhalten.
+
+Dem obigen Beispiel entsprechend würde dies dann so aussehen, jede Klasse beinhaltet 4 Werte:
+
+- Gruppe 1: 1, 2, 3, 4
+- Gruppe 2: 5, 12, 13, 14
+- Gruppe 3: 23, 24, 25, 27
+- Gruppe 4: 35, 36, 37, 50
+- Gruppe 5: 51, 52, 53, 54
 
 ## Standortanalyse
 GIS-gestützte Standortanalyse für Berlin: Raum für neue Boulderhallen
