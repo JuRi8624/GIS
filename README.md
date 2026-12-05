@@ -24,7 +24,7 @@ Gerade deshalb ist Transparenz hier besonders wichtig: Nicht nur unsere Quellen 
 
 Wir haben dies beispielhaft an der Bevölkerungsverteilung in den lebensweltlich orientierten Räumen Berlins anhand unterschiedlicher Klassifizierungen durchgeführt.
 
-#### Klassifizierung nach Jenks
+#### <ins>Klassifizierung nach Jenks</ins>
 Bei der Klassifizierung nach Jenks werden im Grunde Gruppen gebildet, welche untereinander eine maximale Varianz haben, in sich aber so klein wie möglich. Also sind hier insbesondere Werte innerhalb einer Klasse, welche ähnlich sind.
 
 Wenn man von einem Datensatz mit 20 Werten und 5 Klassen ausgeht, kann man sich das folgendermaßen vorstellen:
@@ -35,7 +35,7 @@ Wenn man von einem Datensatz mit 20 Werten und 5 Klassen ausgeht, kann man sich 
 - Klasse 4: 32, 35, 36
 - Klasse 5: 50, 51, 52, 53, 54
 
-#### Klassifizierung in Quantilen
+#### <ins>Klassifizierung in Quantilen</ins>
 Hier wird in fünf gleich große Klassen unabhängig von den Werten unterteilt. Das bedeutet, dass es innerhalb einer Klasse auch hohe Varianzen unter den einzelnen Werten geben kann, die Klassen aber alle gleich viele Werte beinhalten.
 
 Dem obigen Beispiel entsprechend würde dies dann so aussehen, jede Klasse beinhaltet 4 Werte:
@@ -46,7 +46,7 @@ Dem obigen Beispiel entsprechend würde dies dann so aussehen, jede Klasse beinh
 - Klasse 4: 32, 35, 36, 50
 - Klasse 5: 51, 52, 53, 54
 
-#### Klassifizierung in gleichen Intervallen
+#### <ins>Klassifizierung in gleichen Intervallen</ins>
 Die Unterteilung dieser Klassen erfolgt in Intervalle, die alle den gleichen Abstand haben. Die Intervallgrenzen werden hier berechnet: 
 
 $$
