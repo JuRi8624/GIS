@@ -49,9 +49,9 @@ Dem obigen Beispiel entsprechend würde dies dann so aussehen, jede Klasse beinh
 #### Klassifizierung in gleichen Intervallen
 Die Unterteilung dieser Klassen erfolgt in Intervalle, die alle den gleichen Abstand haben. Die Intervallgrenzen werden hier berechnet: 
 
-\[
-\Delta x=\frac{x_{\max}-x_{\min}}{k}
-\]
+$$
+\Delta x = \frac{x_{\max}-x_{\min}}{k}
+$$
 
 ## Standortanalyse
 GIS-gestützte Standortanalyse für Berlin: Raum für neue Boulderhallen
