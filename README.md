@@ -84,6 +84,7 @@ Je nach Ziel der Darstellung ist also eine passende Form zu wählen. Möchte man
 ### Fazit
 
 ## Georeferenzierung Berlin von 1833
+Bei dieser Aufgabe haben wir eine  Karte Berlins von 1833 mit der heutigen StreetMap, also Satellitenaufnahen, georeferenziert. Dafür haben wir uns einige eindeutige Plätze, welche heute noch vorhanden sind, herausgesucht und dann jeweils in der zu transformierenden Karte Berlin und in der StreetMap per Klick als Punkte ausgewählt. Wichtig ist hier insbesondere die Verteilung der Punkte: Es sollte eine möglichst große Fläche gleichmäßig von den Punkten umschlossen sein und mittig 
 ![Georeferenzierung_Berlin](Georeferenzierung_Berlin.png)
 ![Attributtabelle_Kirchen](Attributtabelle_Kirchen.png)
 
