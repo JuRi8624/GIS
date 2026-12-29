@@ -83,6 +83,10 @@ Je nach Ziel der Darstellung ist also eine passende Form zu wählen. Möchte man
 ### Ergenis und Interpretation
 ### Fazit
 
+## Georeferenzierung Berlin von 1833
+![Georeferenzierung_Berlin](Georeferenzierung_Berlin.png)
+
+
 ## Standortanalyse
 GIS-gestützte Standortanalyse für Berlin: Raum für neue Boulderhallen
 ### Projektbeschreibung und Zielsetzung
