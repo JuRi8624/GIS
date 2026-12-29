@@ -85,7 +85,7 @@ Je nach Ziel der Darstellung ist also eine passende Form zu wählen. Möchte man
 
 ## Georeferenzierung Berlin von 1833
 ![Georeferenzierung_Berlin](Georeferenzierung_Berlin.png)
-
+![Attributtabelle_Kirchen](Attributtabelle_Kirchen.png)
 
 ## Standortanalyse
 GIS-gestützte Standortanalyse für Berlin: Raum für neue Boulderhallen
