@@ -5,7 +5,7 @@
 In der ersten Übung des Moduls "Grundlagen der Geoinformationssysteme" haben wir uns mit den Grundlagen von QGIS beschäftigt. Es ging hier also primär um das Kennenlernen einiger Werkzeuge und das Darstellen der Daten im Layout.
 
 ### Methodisches Vorgehen und Gestaltung
-Die zu verwendenden Daten wurden zur Verfügung gestellt und auf Grundlage dieser dann eine Karte zur Sozialstruktur Berlins erstellt. Auf deren Grundlage habe ich die Planungsräume entsprechend ihrer Statusklasse kategorisiert dargestellt, wobei insbesondere bei der Symbolisierung einiges ausprobiert wurde. Für die unbewohnten Gebiete wurde außerdem ein zusätzlicher Datensatz eingebunden, dieser grau dargestellt und der entsprechende Layer oberhalb des Layers der bewohnten Gebiete angeordnet.
+Die zu verwendenden Daten wurden zur Verfügung gestellt und anhand dieser dann eine Karte zur Sozialstruktur Berlins erstellt. Auf deren Grundlage habe ich die Planungsräume entsprechend ihrer Statusklasse kategorisiert dargestellt, wobei insbesondere bei der Symbolisierung einiges ausprobiert wurde. Für die unbewohnten Gebiete wurde außerdem ein zusätzlicher Datensatz eingebunden, dieser grau dargestellt und der entsprechende Layer oberhalb des Layers der bewohnten Gebiete angeordnet.
 
 Außerdem haben wir uns mit der Layoutbearbeitung beschäftigt. Hier stand das Einfügen der Karte, Beschriftungen und insbesondere des zur Karte passenden Maßstabes im Vordergrund sowie das Erstellen der Legende.
 
@@ -72,6 +72,13 @@ Die einzelnen Werte werden dann in die zutreffenden Intervalle geordnet und dies
 Es ist durchaus möglich, dass trotz unterschiedlicher Klassifizierung gleiche Klassen das Ergbenis sind. Dies liegt dann aber an dem entsprechenden Datensatz.
 
 ### Absolute und relative Bevölkerungsdarstellung
+Werden Bevölkerungsdaten in absoluten Zahlen dargestellt, so ist die tatsächliche Anzahl der Personen innerhalb eines definierten Raumes unabhängig von der Fläche angegeben. Das bedeutet, dass man den Größenunterschied der Bevölkerung zwischen verschiedenen Regionen eben aufgrund dieser direkten Personenzahl eindeutig erkennen kann. Jedoch ist der direkte Vergleich von Bevölkerungsstrukturen eingeschränkt, da man nur die absoluten Zahlen unabhängig von ihrem Anteil an der Gesamtbevölkerung vergleichen kann.
+
+Hier ist dann die relative Darstellung von Vorteil: die absoluten Zahlen werden in das Verhältnis zur Fläche (wie es hier im Beispiel ist; es können aber auch andere Parameter sein) gesetzt und so kann dann eine prozentuale Bevölkerungsdichte berechnet werden. Diese relativen Zahlen können nun auch unabhängig von der Gesamtbevölkerung miteinander verglichen werden, da die Fläche berücksichtigt wird und Zahlen in ein Verhältnis gesetzt werden, mit welchem sie eine gleiche Variable (hier die Fläche) berücksichtigen.
+
+Hier ist von Nachteil, dass man die tatsächliche Größe einer Bevölkerung nicht mehr in den Zahlen erkennt.
+Je nach Ziel der Darstellung ist also eine passende Form zu wählen. Möchte man zeigen, wie dicht besiedelt ein Gebiet ist, so sollte man auf die relative Bevölkerungsdarstellung zurückgreifen, während man bei einer Darstellung zur Verdeutlichung der Anzahl der Wahlberechtigten eher die absolute Bevölkerung verwenden sollte.
+
 ### Methodisches Vorgehen
 ### Ergenis und Interpretation
 ### Fazit
