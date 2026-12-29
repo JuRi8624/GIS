@@ -85,11 +85,17 @@ Je nach Ziel der Darstellung ist also eine passende Form zu wählen. Möchte man
 
 ## Georeferenzierung Berlin von 1833
 Bei dieser Aufgabe haben wir eine Karte Berlins aus dem Jahr 1833 anhand einer aktuellen StreetMap georeferenziert. Dafür haben wir einige eindeutig identifizierbare, heute noch vorhandene Plätze herausgesucht und sowohl in der zu transformierenden Karte als auch in der Referenzkarte per Klick als Passpunkte ausgewählt.
+
 Wichtig ist hierbei insbesondere die räumliche Verteilung der Passpunkte: Diese sollten möglichst gleichmäßig über die gesamte Kartenfläche verteilt sein und sowohl in den Randbereichen als auch im Inneren der Fläche liegen. Auf diese Weise wird eine möglichst ausgewogene Bestimmung der Transformationsparameter ermöglicht.
+
 Gerechnet haben wir hier der Einfachheit halber mit der linearen Transformation. Die Karte Berlins von 1833 wird hierbei sowohl verschoben als auch in beiden Koordinatenrichtungen skaliert, jedoch nicht rotiert.
 Bei der Transformation haben wir insbesondere auf die Restklaffungen der einzelnen Passpunkte geachtet. Diese beschreiben die Abweichungen zwischen den transformierten Koordinaten und den vorgegebenen Sollkoordinaten der Passpunkte. Große Restklaffungen können beispielsweise auf ungenau gewählte Passpunkte, Verzerrungen innerhalb der historischen Karte oder ein ungeeignetes Transformationsmodell hindeuten. 
 Bei meiner Georeferenzierung entstanden Restklaffungen von ca. 20m. Da wir nicht die genauesten Punktbestimmungen vorgenommen haben (teilweise haben wir hier nur die PLatzmitte ausgewählt), halte ich diese Restklaffung für unsere Zwecke für ausreichend, auch wenn ich denke, dass  auch mit der Karte von 1833 präzisere Punkte gepickt werden können.
+
 ![Georeferenzierung_Berlin](Georeferenzierung_Berlin.png)
+Anschließend haben wir noch gelernt, Linien, Punkte und Flächen in QGis darzustellen und ihnen auch Attribute zuzuschreiben. 
+
+In diesem Zuge habe ich mehrere Kirchen aus der Karte Berlins von 1833 herausgesucht 
 ![Attributtabelle_Kirchen](Attributtabelle_Kirchen.png)
 
 ## Standortanalyse
