@@ -36,7 +36,7 @@ Wenn man von einem Datensatz mit 20 Werten und 5 Klassen ausgeht, kann man sich 
 - Klasse 5: 50, 51, 52, 53, 54
 
 #### <ins>Klassifizierung in Quantilen</ins>
-Hier wird in fünf gleich große Klassen unabhängig von den Werten unterteilt. Das bedeutet, dass es innerhalb einer Klasse auch hohe Varianzen unter den einzelnen Werten geben kann, die Klassen aber alle gleich viele Werte beinhalten.
+Hier wird in fünf gleich große Klassen anhand sortierter Werte unterteilt. Das bedeutet, dass es innerhalb einer Klasse auch hohe Varianzen unter den einzelnen Werten geben kann, die Klassen aber alle gleich viele Werte beinhalten.
 
 Dem obigen Beispiel entsprechend würde dies dann so aussehen, jede Klasse beinhaltet 4 Werte:
 
@@ -74,7 +74,7 @@ Es ist durchaus möglich, dass trotz unterschiedlicher Klassifizierung gleiche K
 ### Absolute und relative Bevölkerungsdarstellung
 Werden Bevölkerungsdaten in absoluten Zahlen dargestellt, so ist die tatsächliche Anzahl der Personen innerhalb eines definierten Raumes unabhängig von der Fläche angegeben. Das bedeutet, dass man den Größenunterschied der Bevölkerung zwischen verschiedenen Regionen eben aufgrund dieser direkten Personenzahl eindeutig erkennen kann. Jedoch ist der direkte Vergleich von Bevölkerungsstrukturen eingeschränkt, da man nur die absoluten Zahlen unabhängig von ihrem Anteil an der Gesamtbevölkerung vergleichen kann.
 
-Hier ist dann die relative Darstellung von Vorteil: die absoluten Zahlen werden in das Verhältnis zur Fläche (wie es hier im Beispiel ist; es können aber auch andere Parameter sein) gesetzt und so kann dann eine prozentuale Bevölkerungsdichte berechnet werden. Diese relativen Zahlen können nun auch unabhängig von der Gesamtbevölkerung miteinander verglichen werden, da die Fläche berücksichtigt wird und Zahlen in ein Verhältnis gesetzt werden, mit welchem sie eine gleiche Variable (hier die Fläche) berücksichtigen.
+In diesem Fall ist dann die relative Darstellung von Vorteil: die absoluten Zahlen werden in das Verhältnis zur Fläche (wie es hier im Beispiel ist; es können aber auch andere Parameter sein) gesetzt und so kann dann eine prozentuale Bevölkerungsdichte berechnet werden. Diese relativen Zahlen können nun auch unabhängig von der Gesamtbevölkerung miteinander verglichen werden, da die Fläche berücksichtigt wird und Zahlen in ein Verhältnis gesetzt werden, mit welchem sie eine gleiche Variable (hier die Fläche) berücksichtigen.
 
 Hier ist von Nachteil, dass man die tatsächliche Größe einer Bevölkerung nicht mehr in den Zahlen erkennt.
 Je nach Ziel der Darstellung ist also eine passende Form zu wählen. Möchte man zeigen, wie dicht besiedelt ein Gebiet ist, so sollte man auf die relative Bevölkerungsdarstellung zurückgreifen, während man bei einer Darstellung zur Verdeutlichung der Anzahl der Wahlberechtigten eher die absolute Bevölkerung verwenden sollte.
@@ -93,11 +93,13 @@ Bei der Transformation haben wir insbesondere auf die Restklaffungen der einzeln
 Bei meiner Georeferenzierung entstanden Restklaffungen von ca. 20m. Da wir nicht die genauesten Punktbestimmungen vorgenommen haben (teilweise haben wir hier nur die Platzmitte ausgewählt), halte ich diese Restklaffung für unsere Zwecke als ausreichend, auch wenn ich denke, dass auch mit der Karte von 1833 präzisere Punkte gepickt werden können.
 
 ![Georeferenzierung_Berlin](Georeferenzierung_Berlin.png)
-Anschließend haben wir noch gelernt, Linien, Punkte und Flächen in QGis darzustellen und ihnen auch Attribute zuzuschreiben. Als erstes haben wir einzelne Straßenzüge inklusive der Kreuzungen als Linien dargestellt, wobei darauf zu achten war, dass die Kreuzungen jeweils als Linienanfang bzw. -ende zu definieren. Auch haben wir über eine Fläche die Fläche Berlins von 1833 bestimmt, indem wir eine Fläche entlang der damaligen Stadtmauer gezogen haben und im Feldrechner über $area die Fläche ermittelt haben.
+Anschließend haben wir noch gelernt, Linien, Punkte und Flächen in QGis darzustellen und ihnen Attribute zuzuschreiben. Als erstes haben wir einzelne Straßenzüge inklusive der Kreuzungen als Linien dargestellt, wobei darauf zu achten war, dass die Kreuzungen jeweils als Linienanfang bzw. -ende zu definieren. Dies ist wichtig, damit sich kreuzende Straßen in ihrer Topologie zueinander definiert sind und eben nicht einfach zwei Linien ohne Bezug zueinander. Auch haben wir über eine Fläche die Fläche Berlins von 1833 bestimmt, indem wir eine Fläche entlang der damaligen Stadtmauer gezogen haben und im Feldrechner über $area die Fläche ermittelt haben. Dabei bin ich auf ca. 1400 Hektar gekommen.
 
-In diesem Zuge habe ich auch mehrere Kirchen aus der Karte Berlins von 1833 herausgesucht, um diese anschließend als Punkte mit Attributen zu definieren.  
 <p align="center">
   <img src="Attributtabelle_Kirchen.png" width="600">
+  
+In diesem Zuge habe ich auch mehrere Kirchen aus der Karte Berlins von 1833 herausgesucht, um diese anschließend als Punkte mit Attributen zu definieren. Dabei fand ich es besonders interessant zu sehen, wie sich die Stadt innerhalb den letzten knapp 200 Jahren verändert hat und dennoch einige Gebäude, insbesondere Kirchen, weiterhin stehen. Teilweise sind einige Kirchen während der Weltkriege zerstört worden. Trotz dessen können noch die zugehörigen Friedhöfe, wie es beispielsweise bei der Dorotheenkirche der Fall ist, vorhanden. Hier historisch einiges zu recherchieren sowie die zwei übereinanderliegenden Karten zu vergleichen, fand ich sehr spanndend.
+
 
 ## Standortanalyse
 GIS-gestützte Standortanalyse für Berlin: Raum für neue Boulderhallen
