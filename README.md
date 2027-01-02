@@ -15,10 +15,10 @@ Aus der Karte selber ist ersichtlich, dass die Statusklasse "mittel" zu circa zw
 ## Bevölkerungsverteilung in den lebensweltlich orientierten Räumen Berlin (2019)
 ![LOR](LOR.png)
 
-Während der zweiten Übung haben wir zum Einen weitere Werkzeuge in QGIS kennengelernt und Datensätze miteinander verknüpft, zum Anderen haben wir uns aber auch damit beschäftigt, dass unsere Darstellung von gleichen Datensätzen eben unterschiedlich sein kann und Karten daher eben auch beeinflussen können.
+Während der zweiten Übung haben wir zum einen weitere Werkzeuge in QGIS kennengelernt und Datensätze miteinander verknüpft, zum anderen haben wir uns aber auch damit beschäftigt, dass unsere Darstellung von gleichen Datensätzen eben unterschiedlich sein kann und Karten daher eben auch beeinflussen können.
 
 ### Thematik und Problematik
-Einfach gesagt unterliegen Karten einem Problem: selbst bei gleichen Datensätzen können bei unterschiedlicher Auswertung und Darstellung die Ergebnisse anders aussehen. Auch durch intentionale Farbgebung könne wir die Wirkung einer Karte beeinflussen. Wenn dann noch unterschiedliche Analysewerkzeuge hinzukommen, können in Karten dargestellte Daten ihre Wirkung ändern.
+Einfach gesagt unterliegen Karten einem Problem: selbst bei gleichen Datensätzen können bei unterschiedlicher Auswertung und Darstellung die Ergebnisse anders aussehen. Auch durch intentionale Farbgebung können wir die Wirkung einer Karte beeinflussen. Wenn dann noch unterschiedliche Analysewerkzeuge hinzukommen, können in Karten dargestellte Daten ihre Wirkung ändern.
 
 Gerade deshalb ist Transparenz hier besonders wichtig: Nicht nur unsere Quellen müssen offen dargelegt werden, sondern eben auch unsere Vorgehensweise der Bearbeitung oder Klassifizierung von Daten.
 
@@ -56,7 +56,7 @@ $$
 Der Minimalwert der Daten wird hier vom Maximalwert subtrahiert und anschließend durch die Anzahl der gewünschten Klassen geteilt, hier 5. Ein Intervall $\Delta x$ ist hier also 10,6 lang. Daraus entstehen dann folgende Intervallgrenzen:
 
 - Intervall 1: 1 - 11,6
-- Intervall 2: 11, 6 - 22,2
+- Intervall 2: 11,6 - 22,2
 - Intervall 3: 22,2 - 32,8
 - Intervall 4: 32,8 - 43,4
 - Intervall 5: 43,4 - 54,0
@@ -69,7 +69,7 @@ Die einzelnen Werte werden dann in die zutreffenden Intervalle geordnet und dies
 - Klasse 4: 35, 36
 - Klasse 5: 50, 51, 52, 53, 54
 
-Es ist durchaus möglich, dass trotz unterschiedlicher Klassifizierung gleiche Klassen das Ergbenis sind. Dies liegt dann aber an dem entsprechenden Datensatz.
+Es ist durchaus möglich, dass trotz unterschiedlicher Klassifizierung gleiche Klassen das Ergebnis sind. Dies liegt dann aber an dem entsprechenden Datensatz.
 
 ### Absolute und relative Bevölkerungsdarstellung
 Werden Bevölkerungsdaten in absoluten Zahlen dargestellt, so ist die tatsächliche Anzahl der Personen innerhalb eines definierten Raumes unabhängig von der Fläche angegeben. Das bedeutet, dass man den Größenunterschied der Bevölkerung zwischen verschiedenen Regionen eben aufgrund dieser direkten Personenzahl eindeutig erkennen kann. Jedoch ist der direkte Vergleich von Bevölkerungsstrukturen eingeschränkt, da man nur die absoluten Zahlen unabhängig von ihrem Anteil an der Gesamtbevölkerung vergleichen kann.
@@ -90,10 +90,10 @@ Wichtig ist hierbei insbesondere die räumliche Verteilung der Passpunkte: Diese
 
 Gerechnet haben wir hier der Einfachheit halber mit der linearen Transformation. Die Karte Berlins von 1833 wird hierbei sowohl verschoben als auch in beiden Koordinatenrichtungen skaliert, jedoch nicht rotiert.
 Bei der Transformation haben wir insbesondere auf die Restklaffungen der einzelnen Passpunkte geachtet. Diese beschreiben die Abweichungen zwischen den transformierten Koordinaten und den vorgegebenen Sollkoordinaten der Passpunkte. Große Restklaffungen können beispielsweise auf ungenau gewählte Passpunkte, Verzerrungen innerhalb der historischen Karte oder ein ungeeignetes Transformationsmodell hindeuten. 
-Bei meiner Georeferenzierung entstanden Restklaffungen von ca. 20m. Da wir nicht die genauesten Punktbestimmungen vorgenommen haben (teilweise haben wir hier nur die Platzmitte ausgewählt), halte ich diese Restklaffung für unsere Zwecke als ausreichend, auch wenn ich denke, dass auch mit der Karte von 1833 präzisere Punkte gepickt werden können.
+Bei meiner Georeferenzierung entstanden Restklaffungen von ca. 20m. Da wir nicht die genauesten Punktbestimmungen vorgenommen haben (teilweise haben wir hier nur die Platzmitte ausgewählt), halte ich diese Restklaffung für unsere Zwecke ausreichend, auch wenn ich denke, dass auch mit der Karte von 1833 präzisere Punkte gepickt werden können.
 
 ![Georeferenzierung_Berlin](Georeferenzierung_Berlin.png)
-Anschließend haben wir noch gelernt, Linien, Punkte und Flächen in QGis darzustellen und ihnen Attribute zuzuschreiben. Als erstes haben wir einzelne Straßenzüge inklusive der Kreuzungen als Linien dargestellt, wobei darauf zu achten war, dass die Kreuzungen jeweils als Linienanfang bzw. -ende zu definieren. Dies ist wichtig, damit sich kreuzende Straßen in ihrer Topologie zueinander definiert sind und eben nicht einfach zwei Linien ohne Bezug zueinander. Auch haben wir über eine Fläche die Fläche Berlins von 1833 bestimmt, indem wir eine Fläche entlang der damaligen Stadtmauer gezogen haben und im Feldrechner über $area die Fläche ermittelt haben. Dabei bin ich auf ca. 1.400 Hektar gekommen.
+Anschließend haben wir noch gelernt, Linien, Punkte und Flächen in QGIS darzustellen und ihnen Attribute zuzuschreiben. Als erstes haben wir einzelne Straßenzüge inklusive der Kreuzungen als Linien dargestellt, wobei darauf zu achten war, dass die Kreuzungen jeweils als Linienanfang bzw. -ende zu definieren sind. Dies ist wichtig, damit sich kreuzende Straßen in ihrer Topologie zueinander definiert sind und eben nicht einfach zwei Linien ohne Bezug zueinander. Auch haben wir über eine Fläche die Fläche Berlins von 1833 bestimmt, indem wir eine Fläche entlang der damaligen Stadtmauer gezogen haben und im Feldrechner über $area die Fläche ermittelt haben. Dabei bin ich auf ca. 1.400 Hektar gekommen.
 
 <p align="center">
   <img src="Attributtabelle_Kirchen.png" width="600">
@@ -108,9 +108,9 @@ Seit einigen Jahren gewinnt Bouldern, also das Klettern ohne Hilfsmittel in verh
 ### Kriterien der Standortanalyse
 Für die Standortanalyse in QGIS wurde sich auf fünf Kriterien fokussiert, zusätzlich ist noch ein sechstes Kriterium angedacht.
 
-1. Gebäudegrundfläche: Die Fläche des Bestandgebäudes, in welche die Boulderhalle gebaut werden soll, beträgt mindestens 2000m². Dies ist daraus abgeleitet, dass Boulderhallen im Schnitt eine Fläche von 1500m² bis 3000m² haben.
+1. Gebäudegrundfläche: Die Fläche des Bestandsgebäudes, in welche die Boulderhalle gebaut werden soll, beträgt mindestens 2000m². Dies ist daraus abgeleitet, dass Boulderhallen im Schnitt eine Fläche von 1500m² bis 3000m² haben.
 
-2. Gebäudefunktion: Die vorhandene Nutzung muss geeignet sein. Das bedeutet, dass das Gebäude überwiegend gewerblich oder industriell genutzt werden sollte. Zum Einen, weil eine Boulderhalle letztlich ein gewerbliches Freizeitangebot ist, zum anderen aber auch, weil Industrie- und Gewerbegebäude häufig baulich geeigneter für eine Boulderhalle sind, als beispielsweise Wohngebäude.
+2. Gebäudefunktion: Die vorhandene Nutzung muss geeignet sein. Das bedeutet, dass das Gebäude überwiegend gewerblich oder industriell genutzt werden sollte. Zum einen, weil eine Boulderhalle letztlich ein gewerbliches Freizeitangebot ist, zum anderen aber auch, weil Industrie- und Gewerbegebäude häufig baulich geeigneter für eine Boulderhalle sind als beispielsweise Wohngebäude.
 
 3. Konkurrenzsituation: Die Boulderhalle sollte mind. 2km (später auf 4km erweitert) vom nächsten Boulder- oder Kletterangebot entfernt sein, damit sie sich wirtschaftlich etablieren kann und idealerweise einen "Versorgungsengpass" stillt. 
 
@@ -142,7 +142,7 @@ Teilweise eliminierten einzelne Kriterien weitaus weniger Gebäude, als ich zun�
 
 Während der Bearbeitung ist außerdem aufgefallen, dass trotz aller Kriterien noch knapp 160 Gebäude bei Beendigung der Analyse als nächster Boulderhallenstandort infrage kamen. Da dies für eine händische Bewertung noch zu viele sind, habe ich das dritte Kriterium, die Konkurrenzsituation, auf 4km Luftlinie bis zur nächsten Boulderhalle angepasst und so die potenziellen Gebäude auf 41 verringert. Sollte sich unter diesen bei der Bewertung vor Ort keines als geeignet herausstellen, halte ich es für sinnvoll, eben dieses dritte Kriterium wieder nach unten hin anzupassen.
 
-Ursprünglich hatte ich zudem auch geplant die Gebäudehöhe bzw. innere Raumhöhe in QGIS zu beachten. Jedoch habe ich hierfür keinen entsprechenden und insbesondere vollständigen Datensatz gefunden, dieses Kriterium also wieder verworfen. Ein ähnliches Problem hatte ich, als ich die momentane Nutzung und somit vielleicht leerstehende und ungenutzte Gebäude herausfinden wollte: Auch hierzu habe ich keine zufriedenstellenden Daten gefunden. 
+Ursprünglich hatte ich zudem auch geplant, die Gebäudehöhe bzw. innere Raumhöhe in QGIS zu beachten. Jedoch habe ich hierfür keinen entsprechenden und insbesondere vollständigen Datensatz gefunden, dieses Kriterium also wieder verworfen. Ein ähnliches Problem hatte ich, als ich die momentane Nutzung und somit vielleicht leerstehende und ungenutzte Gebäude herausfinden wollte: Auch hierzu habe ich keine zufriedenstellenden Daten gefunden. 
 Bei dem Datensatz für die Boulderhallen gibt es eine weitere Einschränkung. Ursprünglich wollte ich nur reine Boulderhallen in diesem Datensatz hinterlegt haben. Jedoch wurden bei verschiedenen Abfragen bestimmte Boulderhallen letztlich nicht mit ausgegeben, da vermutlich nicht bei jeder Halle alle Attribute vollständig und korrekt ausgefüllt sind bzw. manche Abfragen Boulderhallen mit Outdoor-Bereich ausgeschlossen haben. Ich habe verschiedene Abfragen verwendet: 'sport'!='climbing', 'indoor'='yes', 'name'~'boulder'. Da ich bei keiner auf reine Boulderhallen limitierenden Abfrage wirklich sicher sein konnte, dass alle Boulderhallen in dem Datensatz enthalten sind, habe ich mich schließlich für eine allgemeinere Abfrage entschieden, die auch Kletterhallen beinhaltet (siehe Quellen). Es besteht die Möglichkeit, dass durch eben diese allgemeinere Abfrage potenzielle Standorte für die Boulderhalle ausgeschlossen werden, jedoch habe ich in diesem Fall dies der Unvollständigkeit der Daten vorgezogen. 
 
 Dennoch konnte ich mit den genutzten Daten durchaus eine Vorauswahl treffen.
@@ -155,7 +155,7 @@ Das Ergebnis meiner Analyse sind 41 potenzielle Standorte für eine Boulderhalle
 
 Auffällig ist hierbei, dass diese weniger einzeln in Berlin verteilt sind, sondern eher "Cluster" bilden, was vermutlich an der Auswahl der Gebäudefunktion liegt, da mehrere flächenmäßig größere Gebäude eben typisch für Gewerbe- und Industrieflächen sind. Hervorzuheben ist hier insbesondere das Gewerbegebiet Quickborner Straße im Norden der Stadt, da es, anders als andere potenzielle Standorte, nicht zwischen mehreren schon bestehenden Boulder- und Kletterhallen liegt und deshalb durchaus eine Angebotslücke darstellen könnte.
 
-Das GIS-Verfahren eignet sich meiner Meinung nach zu einer Vorauswahl für potenzielle Standpunkte, birgt aber eben auch die Gefahr,  gut gelegene Standorte durch einen schnellen vollständigen Ausschluss zu übersehen. Dieses Problem wäre durch eine Gewichtung der Kriterien zu umgehen, da Standorte so nicht vollständig ausgeschlossen werden, sondern eben eher als geeignet oder weniger geeignet kategorisiert werden.
+Das GIS-Verfahren eignet sich meiner Meinung nach zu einer Vorauswahl für potenzieller Standorte, birgt aber eben auch die Gefahr, gut gelegene Standorte durch einen schnellen vollständigen Ausschluss zu übersehen. Dieses Problem wäre durch eine Gewichtung der Kriterien zu umgehen, da Standorte so nicht vollständig ausgeschlossen werden, sondern eben eher als geeignet oder weniger geeignet kategorisiert werden.
 
 Des Weiteren reicht die Standortanalyse selbstverständlich nicht aus, um wirklich einen passenden Standort zu finden, da zu viele wichtige Kriterien weiterhin offen bleiben: Sind die Räume im Gebäude hoch genug? Darf umgebaut werden? Ist das Gebäude frei?
 
