@@ -142,7 +142,8 @@ Teilweise eliminierten einzelne Kriterien weitaus weniger Gebäude, als ich zun�
 
 Während der Bearbeitung ist außerdem aufgefallen, dass trotz aller Kriterien noch knapp 160 Gebäude bei Beendigung der Analyse als nächster Boulderhallenstandort infrage kamen. Da dies für eine händische Bewertung noch zu viele sind, habe ich das dritte Kriterium, die Konkurrenzsituation, auf 4km Luftlinie bis zur nächsten Boulderhalle angepasst und so die potenziellen Gebäude auf 41 verringert. Sollte sich unter diesen bei der Bewertung vor Ort keines als geeignet herausstellen, halte ich es für sinnvoll, eben dieses dritte Kriterium wieder nach unten hin anzupassen.
 
-Ursprünglich hatte ich zudem auch geplant die Gebäudehöhe bzw. innere Raumhöhe in QGIS zu beachten. Jedoch habe ich hierfür keinen entsprechenden und insbesondere vollständigen Datensatz gefunden, dieses Kriterium also wieder verworfen. Ein ähnliches Problem hatte ich, als ich die momentane Nutzung und somit vielleicht leerstehende und ungenutzte Gebäude herausfinden wollte: Auch hierzu habe ich keine zufriedenstellenden Daten gefunden.
+Ursprünglich hatte ich zudem auch geplant die Gebäudehöhe bzw. innere Raumhöhe in QGIS zu beachten. Jedoch habe ich hierfür keinen entsprechenden und insbesondere vollständigen Datensatz gefunden, dieses Kriterium also wieder verworfen. Ein ähnliches Problem hatte ich, als ich die momentane Nutzung und somit vielleicht leerstehende und ungenutzte Gebäude herausfinden wollte: Auch hierzu habe ich keine zufriedenstellenden Daten gefunden. 
+Bei dem Datensatz für die Boulderhallen gibt es eine weitere Einschränkung. Ursprünglich wollte ich nur reine Boulderhallen in diesem Datensatz hinterlegt haben. Jedoch wurden bei verschiedenen Abfragen bestimmte Boulderhallen letztlich nicht mit ausgegeben, da vermutlich nicht bei jeder Halle alle Attribute vollständig und korrekt ausgefüllt sind bzw. manche Abfragen Boulderhallen mit Outdoor-Bereich ausgeschlossen haben. Ich habe verschiedene Abfragen verwenden: 'sport'!='climbing', 'indoor'='yes', 'name'~'boulder'. Da ich bei keiner auf reine Boulderhallen limitierende Abfrage wirklich sicher sein konnte, dass alle Boulderhallen in dem Datensatz enthalten sind, habe ich mich schließlich für eine allgemeinere Abfrage entschieden, die auch Kletterhallen beinhaltet (siehe Quellen).  
 
 Dennoch konnte ich mit den genutzten Daten durchaus eine Vorauswahl treffen.
 
@@ -164,7 +165,7 @@ Als nächsten Schritt müsste man nun also die einzelnen Gebäude ihrer Tauglich
 
 - Senatsverwaltung für Stadtentwicklung, Bauen und Wohnen Berlin: [ALKIS Berlin Gebäude (WFS)](https://daten.berlin.de/datensaetze/alkis-berlin-gebaude-wfs-728b368a). Layer: `alkis_gebaeude:gebaeude`. Lizenz: Datenlizenz Deutschland – Zero 2.0. [21.11.2026]
 
-- OpenStreetMap: [OpenStreetMap](https://www.openstreetmap.org/copyright). Verwendete Daten: Standorte bestehender Boulder- und Kletterhallen in Berlin. Verwendete Suche:
+- © OpenStreetMap: [OpenStreetMap](https://www.openstreetmap.org/copyright). Verwendete Daten: Standorte bestehender Boulder- und Kletterhallen in Berlin. Verwendete Suche:
 
 ```
 [out:json][timeout:90];
@@ -176,7 +177,6 @@ area['name'='Berlin']
 (
   nwr['sport'='climbing'](area.searchArea);
   nwr['climbing:boulder'='yes'](area.searchArea);
-  nwr['name'~'boulder|kletter',i](area.searchArea);
 );
 
 out center;
