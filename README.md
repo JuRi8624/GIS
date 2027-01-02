@@ -161,14 +161,23 @@ Des Weiteren reicht die Standortanalyse selbstverständlich nicht aus, um wirkli
 Als nächsten Schritt müsste man nun also die einzelnen Gebäude ihrer Tauglichkeit nach bewerten. Und hierfür liefert die Standortanalyse bereits eine solide Grundlage.
 
 ### Datengrundlage
-Senatsverwaltung für Stadtentwicklung, Bauen und Wohnen Berlin: ALKIS Berlin Gebäude. Web Feature Service (WFS), Layer alkis_gebaeude:gebaeude. Geoportal Berlin. Lizenz: Datenlizenz Deutschland - Zero 2.0. [21.11.2026]
 
-c OpenStreetMap-Mitwirkende: Standorte bestehender Boulderhallen Berlin. OpenStreetMap, Lizenz: Open Database License (ODbL) 1.0. [21.11.2026]
+- Senatsverwaltung für Stadtentwicklung, Bauen und Wohnen Berlin: [ALKIS Berlin Gebäude (WFS)](https://daten.berlin.de/datensaetze/alkis-berlin-gebaude-wfs-728b368a). Layer: `alkis_gebaeude:gebaeude`. Lizenz: Datenlizenz Deutschland – Zero 2.0. [21.11.2026]
 
-VBB Verkehrsbund Berlin-Brandenburg GmbH: VBB-Fahrplandaten (GTFS), Datei stops.txt. Haltestellenkoordinaten des Verkehrsbundes Berlin-Brandenburg. Lizenz: Creative Commons Attribution 4.0 International (CC BY 4.0). [21.11.2026]
+- OpenStreetMap: [OpenStreetMap](https://www.openstreetmap.org/copyright). Verwendete Daten: Standorte bestehender Boulder- und Kletterhallen in Berlin. Verwendete Suche: [out:json][timeout:90];
+area['name'='Berlin']['boundary'='administrative']['admin_level'='4']->.searchArea;
+(
+  nwr['sport'='climbing'](area.searchArea);
+  nwr['climbing:boulder'='yes']['indoor'='yes'](area.searchArea);
+  nwr['name'~'boulder|kletter',i](area.searchArea); 
+  );
+out center;.
+Lizenz: ODbL 1.0. [21.11.2026]
 
-Senatsverwaltung für Stadtentwicklung, Bauen und Wohnen Berlin: Lebensweltlich orientierte Räume (LOR), Planungsräume der seit 01.01.2021 geltenden Gebietsgliederung. [21.11.2026]
+- VBB Verkehrsverbund Berlin-Brandenburg GmbH: [VBB-Fahrplandaten via GTFS](https://daten.berlin.de/datensaetze/vbb-fahrplandaten-via-gtfs). Datei: `stops.txt`. Lizenz: CC BY 4.0. [21.11.2026]
 
-Amt für Statistik Berlin-Brandenburg: Einwohnerregisterstatistik Berlin, Einwohnerinnen und Einwohner in Lebensweltlich orientierten Räumen (LOR), verwendeter Datensatz: EWR_L21_202412E_Matrix.csv, Stand 31.12.2024. [21.11.2026]
+- Amt für Statistik Berlin-Brandenburg: [Lebensweltlich orientierte Räume (LOR) (01.01.2021) – WFS](https://daten.berlin.de/datensaetze/lebensweltlich-orientierte-raume-lor-01-01-2021-wfs-34c86848). Verwendete Ebene: Planungsräume. Lizenz: CC BY 3.0 DE. [21.11.2026]
+
+- Amt für Statistik Berlin-Brandenburg: [Einwohnerinnen und Einwohner in Berlin in LOR-Planungsräumen am 31.12.2024](https://daten.berlin.de/datensaetze/einwohnerinnen-und-einwohner-in-berlin-in-lor-planungsraumen-am-31-12-2024). CSV-Datei: `EWR_L21_202412E_Matrix.csv`. Datenstand: 31.12.2024. Lizenz: CC BY. [21.11.2026]
 
 Eigene Weiterverarbeitung und Verknüpfung der Daten in QGIS.
