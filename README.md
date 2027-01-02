@@ -96,7 +96,8 @@ Bei meiner Georeferenzierung entstanden Restklaffungen von ca. 20m. Da wir nicht
 Anschließend haben wir noch gelernt, Linien, Punkte und Flächen in QGis darzustellen und ihnen auch Attribute zuzuschreiben. Als erstes haben wir einzelne Straßenzüge inklusive der Kreuzungen als Linien dargestellt, wobei darauf zu achten war, dass die Kreuzungen jeweils als Linienanfang bzw. -ende zu definieren. Auch haben wir über eine Fläche die Fläche Berlins von 1833 bestimmt, indem wir eine Fläche entlang der damaligen Stadtmauer gezogen haben und im Feldrechner über $area die Fläche ermittelt haben.
 
 In diesem Zuge habe ich auch mehrere Kirchen aus der Karte Berlins von 1833 herausgesucht, um diese anschließend als Punkte mit Attributen zu definieren.  
-![Attributtabelle_Kirchen](Attributtabelle_Kirchen.png)
+<p align="center">
+  <img src="Attributtabelle_Kirchen.png" width="600">
 
 ## Standortanalyse
 GIS-gestützte Standortanalyse für Berlin: Raum für neue Boulderhallen
