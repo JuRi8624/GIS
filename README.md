@@ -164,14 +164,22 @@ Als nächsten Schritt müsste man nun also die einzelnen Gebäude ihrer Tauglich
 
 - Senatsverwaltung für Stadtentwicklung, Bauen und Wohnen Berlin: [ALKIS Berlin Gebäude (WFS)](https://daten.berlin.de/datensaetze/alkis-berlin-gebaude-wfs-728b368a). Layer: `alkis_gebaeude:gebaeude`. Lizenz: Datenlizenz Deutschland – Zero 2.0. [21.11.2026]
 
-- OpenStreetMap: [OpenStreetMap](https://www.openstreetmap.org/copyright). Verwendete Daten: Standorte bestehender Boulder- und Kletterhallen in Berlin. Verwendete Suche: [out:json][timeout:90];
-area['name'='Berlin']['boundary'='administrative']['admin_level'='4']->.searchArea;
+- OpenStreetMap: [OpenStreetMap](https://www.openstreetmap.org/copyright). Verwendete Daten: Standorte bestehender Boulder- und Kletterhallen in Berlin. Verwendete Suche:
+
+```[out:json][timeout:90];
+
+area['name'='Berlin']
+    ['boundary'='administrative']
+    ['admin_level'='4']->.searchArea;
+
 (
   nwr['sport'='climbing'](area.searchArea);
-  nwr['climbing:boulder'='yes']['indoor'='yes'](area.searchArea);
-  nwr['name'~'boulder|kletter',i](area.searchArea); 
-  );
-out center;.
+  nwr['climbing:boulder'='yes'](area.searchArea);
+  nwr['name'~'boulder|kletter',i](area.searchArea);
+);
+
+out center;
+```
 Lizenz: ODbL 1.0. [21.11.2026]
 
 - VBB Verkehrsverbund Berlin-Brandenburg GmbH: [VBB-Fahrplandaten via GTFS](https://daten.berlin.de/datensaetze/vbb-fahrplandaten-via-gtfs). Datei: `stops.txt`. Lizenz: CC BY 4.0. [21.11.2026]
