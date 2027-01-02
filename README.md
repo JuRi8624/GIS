@@ -166,7 +166,8 @@ Als nächsten Schritt müsste man nun also die einzelnen Gebäude ihrer Tauglich
 
 - OpenStreetMap: [OpenStreetMap](https://www.openstreetmap.org/copyright). Verwendete Daten: Standorte bestehender Boulder- und Kletterhallen in Berlin. Verwendete Suche:
 
-```[out:json][timeout:90];
+```
+[out:json][timeout:90];
 
 area['name'='Berlin']
     ['boundary'='administrative']
