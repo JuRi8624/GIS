@@ -80,7 +80,7 @@ Hier ist von Nachteil, dass man die tatsächliche Größe einer Bevölkerung nic
 Je nach Ziel der Darstellung ist also eine passende Form zu wählen. Möchte man zeigen, wie dicht besiedelt ein Gebiet ist, so sollte man auf die relative Bevölkerungsdarstellung zurückgreifen, während man bei einer Darstellung zur Verdeutlichung der Anzahl der Wahlberechtigten eher die absolute Bevölkerung verwenden sollte.
 
 ### Methodisches Vorgehen
-### Ergenis und Interpretation
+### Ergebnis und Interpretation
 ### Fazit
 
 ## Georeferenzierung Berlin von 1833
@@ -90,12 +90,12 @@ Wichtig ist hierbei insbesondere die räumliche Verteilung der Passpunkte: Diese
 
 Gerechnet haben wir hier der Einfachheit halber mit der linearen Transformation. Die Karte Berlins von 1833 wird hierbei sowohl verschoben als auch in beiden Koordinatenrichtungen skaliert, jedoch nicht rotiert.
 Bei der Transformation haben wir insbesondere auf die Restklaffungen der einzelnen Passpunkte geachtet. Diese beschreiben die Abweichungen zwischen den transformierten Koordinaten und den vorgegebenen Sollkoordinaten der Passpunkte. Große Restklaffungen können beispielsweise auf ungenau gewählte Passpunkte, Verzerrungen innerhalb der historischen Karte oder ein ungeeignetes Transformationsmodell hindeuten. 
-Bei meiner Georeferenzierung entstanden Restklaffungen von ca. 20m. Da wir nicht die genauesten Punktbestimmungen vorgenommen haben (teilweise haben wir hier nur die PLatzmitte ausgewählt), halte ich diese Restklaffung für unsere Zwecke für ausreichend, auch wenn ich denke, dass  auch mit der Karte von 1833 präzisere Punkte gepickt werden können.
+Bei meiner Georeferenzierung entstanden Restklaffungen von ca. 20m. Da wir nicht die genauesten Punktbestimmungen vorgenommen haben (teilweise haben wir hier nur die Platzmitte ausgewählt), halte ich diese Restklaffung für unsere Zwecke als ausreichend, auch wenn ich denke, dass auch mit der Karte von 1833 präzisere Punkte gepickt werden können.
 
 ![Georeferenzierung_Berlin](Georeferenzierung_Berlin.png)
-Anschließend haben wir noch gelernt, Linien, Punkte und Flächen in QGis darzustellen und ihnen auch Attribute zuzuschreiben. 
+Anschließend haben wir noch gelernt, Linien, Punkte und Flächen in QGis darzustellen und ihnen auch Attribute zuzuschreiben. Als erstes haben wir einzelne Straßenzüge inklusive der Kreuzungen als Linien dargestellt, wobei darauf zu achten war, dass die Kreuzungen jeweils als Linienanfang bzw. -ende zu definieren. Auch haben wir über eine Fläche die Fläche Berlins von 1833 bestimmt, indem wir eine Fläche entlang der damaligen Stadtmauer gezogen haben und im Feldrechner über $area die Fläche ermittelt haben.
 
-In diesem Zuge habe ich mehrere Kirchen aus der Karte Berlins von 1833 herausgesucht 
+In diesem Zuge habe ich auch mehrere Kirchen aus der Karte Berlins von 1833 herausgesucht, um diese anschließend als Punkte mit Attributen zu definieren.  
 ![Attributtabelle_Kirchen](Attributtabelle_Kirchen.png)
 
 ## Standortanalyse
