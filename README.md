@@ -93,13 +93,12 @@ Bei der Transformation haben wir insbesondere auf die Restklaffungen der einzeln
 Bei meiner Georeferenzierung entstanden Restklaffungen von ca. 20m. Da wir nicht die genauesten Punktbestimmungen vorgenommen haben (teilweise haben wir hier nur die Platzmitte ausgewählt), halte ich diese Restklaffung für unsere Zwecke als ausreichend, auch wenn ich denke, dass auch mit der Karte von 1833 präzisere Punkte gepickt werden können.
 
 ![Georeferenzierung_Berlin](Georeferenzierung_Berlin.png)
-Anschließend haben wir noch gelernt, Linien, Punkte und Flächen in QGis darzustellen und ihnen Attribute zuzuschreiben. Als erstes haben wir einzelne Straßenzüge inklusive der Kreuzungen als Linien dargestellt, wobei darauf zu achten war, dass die Kreuzungen jeweils als Linienanfang bzw. -ende zu definieren. Dies ist wichtig, damit sich kreuzende Straßen in ihrer Topologie zueinander definiert sind und eben nicht einfach zwei Linien ohne Bezug zueinander. Auch haben wir über eine Fläche die Fläche Berlins von 1833 bestimmt, indem wir eine Fläche entlang der damaligen Stadtmauer gezogen haben und im Feldrechner über $area die Fläche ermittelt haben. Dabei bin ich auf ca. 1400 Hektar gekommen.
+Anschließend haben wir noch gelernt, Linien, Punkte und Flächen in QGis darzustellen und ihnen Attribute zuzuschreiben. Als erstes haben wir einzelne Straßenzüge inklusive der Kreuzungen als Linien dargestellt, wobei darauf zu achten war, dass die Kreuzungen jeweils als Linienanfang bzw. -ende zu definieren. Dies ist wichtig, damit sich kreuzende Straßen in ihrer Topologie zueinander definiert sind und eben nicht einfach zwei Linien ohne Bezug zueinander. Auch haben wir über eine Fläche die Fläche Berlins von 1833 bestimmt, indem wir eine Fläche entlang der damaligen Stadtmauer gezogen haben und im Feldrechner über $area die Fläche ermittelt haben. Dabei bin ich auf ca. 1.400 Hektar gekommen.
 
 <p align="center">
   <img src="Attributtabelle_Kirchen.png" width="600">
   
-In diesem Zuge habe ich auch mehrere Kirchen aus der Karte Berlins von 1833 herausgesucht, um diese anschließend als Punkte mit Attributen zu definieren. Dabei fand ich es besonders interessant zu sehen, wie sich die Stadt innerhalb den letzten knapp 200 Jahren verändert hat und dennoch einige Gebäude, insbesondere Kirchen, weiterhin stehen. Teilweise sind einige Kirchen während der Weltkriege zerstört worden. Trotz dessen können noch die zugehörigen Friedhöfe, wie es beispielsweise bei der Dorotheenkirche der Fall ist, vorhanden. Hier historisch einiges zu recherchieren sowie die zwei übereinanderliegenden Karten zu vergleichen, fand ich sehr spanndend.
-
+In diesem Zuge habe ich auch mehrere Kirchen aus der Karte Berlins von 1833 herausgesucht, um diese anschließend als Punkte mit Attributen zu definieren. Dabei fand ich es besonders interessant zu sehen, wie sich die Stadt innerhalb der letzten knapp 200 Jahren verändert hat und dennoch einige Gebäude, insbesondere Kirchen, weiterhin stehen. Teilweise sind einige Kirchen während der Weltkriege zerstört worden. Dennoch können noch die zugehörigen Friedhöfe, wie es beispielsweise bei der Dorotheenkirche der Fall ist, vorhanden sein. Hier historisch einiges zu recherchieren sowie die zwei übereinanderliegenden Karten zu vergleichen, fand ich sehr spannend.
 
 ## Standortanalyse
 GIS-gestützte Standortanalyse für Berlin: Raum für neue Boulderhallen
@@ -120,7 +119,6 @@ Für die Standortanalyse in QGIS wurde sich auf fünf Kriterien fokussiert, zus�
 5. Demografisches Nachfragepotenzial: Bei einer Aufteilung in Quantile der Bevölkerungsdichte von 15- bis 45-Jährigen sollte die Boulderhalle entweder in oder 500m entfernt von einem Raum der oberen 40% liegen, da besonders bei jungen Menschen eine höhere Nachfrage vorhanden ist.
 
 6. Bauliche Eignung und Verfügbarkeit: Gebäudehöhe, Innenraumhöhe, Eigentumsverhältnisse, Baurecht etc. Dies ist kein Teil der GIS-gestützten Standortanalyse mehr und sollte direkt vor Ort und mit Eigenrecherche individuell für jedes Gebäude untersucht werden.
-
 
 ![Kriterien](Kriterien_Standortanalyse_Boulderhalle.png)
 [Die Karte als PDF ansehen](Kriterien_Standortanalyse_Boulderhalle.pdf)
